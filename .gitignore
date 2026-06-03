@@ -1,0 +1,29 @@
+### Ignore editor/OS artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env/
+.venv/
+
+### Python
+__pycache__/
+*.py[cod]
+
+### Logs and temp
+*.log
+tmp/
+build/
+
+### Keys and secrets (do NOT commit private keys)
+*.p12
+*.pem
+*.key
+
+### OS and misc
+ehthumbs.db
+desktop.ini
+
+### Ignore local output (but keep compiled/ and signed/ if you choose to track them)
+# compiled/
+# signed/
